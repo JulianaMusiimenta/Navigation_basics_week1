@@ -1,0 +1,37 @@
+name: flutter_navigation_week1
+description: "A Flutter project for Week 1 Navigation exercises"
+
+publish_to: 'none' # Keep private
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.9.2 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  # Optional: Add this if you want easier state management for future features
+  provider: ^6.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Optional: Add your image assets here if needed later
+  # assets:
+  #   - assets/images/
+  
+  # Optional: Add custom fonts if needed
+  # fonts:
+  #   - family: Roboto
+  #     fonts:
+  #       - asset: fonts/Roboto-Regular.ttf
+  #       - asset: fonts/Roboto-Bold.ttf
+  #         weight: 700
